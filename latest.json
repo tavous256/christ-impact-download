@@ -1,7 +1,7 @@
 {
  "versionCode": 1280,
  "version": "build 280",
- "sizeMB": 130,
+ "sizeMB": 136,
  "required": false,
  "notes": [
   "Added sign in with Google",
