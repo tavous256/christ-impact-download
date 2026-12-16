@@ -1,14 +1,14 @@
 {
-  "versionCode": 1323,
-  "version": "build 323",
-  "sizeMB": 132,
+  "versionCode": 1376,
+  "version": "build 376",
+  "sizeMB": 133,
   "required": false,
   "notes": [
-    "Opens on Android TV and tablets (turns sideways on big screens)",
-    "The Prayer wall is now a 3D prayer room",
-    "Added sending your location and nearby places",
-    "Added sharing your live location",
-    "Added voice and video calls"
+    "Christmas app icon",
+    "The app no longer freezes when left open",
+    "Home banner taps work again (back, pause, next)",
+    "New Podcast section in Teaching",
+    "Rhema AI is now on the Home shortcuts"
   ],
-  "url": "https://github.com/tavous256/christ-impact-download/releases/download/build-323/christ-impact.apk"
+  "url": "https://github.com/tavous256/christ-impact-download/releases/download/build-376/christ-impact.apk"
 }
